@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+  <meta name="theme-color" content="#111827" />
+  <title>BOCKGAME – Der geile Badebock</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" width="1280" height="720" aria-label="Bockgame"></canvas>
+    <section id="menu" class="panel">
+      <h1>BOCKGAME</h1>
+      <p>Der geile Badebock</p>
+      <button id="startBtn">LEVEL 1 STARTEN</button>
+      <small>Flughafen · Gate B17 · Abflug nach Thailand</small>
+    </section>
+    <div id="touch" aria-label="Touch-Steuerung">
+      <button data-key="left">◀</button>
+      <button data-key="right">▶</button>
+      <button data-key="jump">▲</button>
+      <button data-key="dash">TESTO</button>
+      <button data-key="spray">SPRAY</button>
+    </div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

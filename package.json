@@ -1,0 +1,9 @@
+{
+  "name": "der-geile-badebock",
+  "version": "0.0.2",
+  "private": true,
+  "description": "BOCKGAME browser prototype – Badebock character and sunburn system",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
